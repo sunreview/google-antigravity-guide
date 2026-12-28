@@ -18,7 +18,7 @@ This guide walks through setting up **Google Antigravity** from scratch in three
 
 Always follow this order to avoid buying a subscription on an ineligible account:
 
-1. **Part 1**: Prepare a **US-region Google account** (or change your existing account's country association to the US).
+1. **Part 1**: Prepare a **US-region Google account** (switch your existing account to US, or grab a **[US Google Account on OKSub · ¥12 auto-delivery](https://oksub.net/checkout/google-us-account)**).
 2. **Part 2**: Download **Antigravity**, sign in, and pass Google's account verification using **`Take a selfie with your phone`**.
 3. **Part 3**: Upgrade to **Google AI Pro** (or Ultra 5x / 20x) via **[OKSub](https://oksub.net/gemini)** with Alipay — no Google password required.
 
@@ -123,6 +123,7 @@ Once your account passes Antigravity verification and has no active Google One /
 
 ## 🔗 Links
 
+- US Google Account (¥12 auto-delivery with 2FA): [https://oksub.net/checkout/google-us-account](https://oksub.net/checkout/google-us-account)
 - Web Guide (Chinese): [https://oksub.net/blog/antigravity-guide](https://oksub.net/blog/antigravity-guide)
 - OKSub Gemini Store: [https://oksub.net/gemini](https://oksub.net/gemini)
 - Support: WeChat `gracereview716` / Telegram [@aispace_kefu](https://t.me/aispace_kefu)
