@@ -15,7 +15,7 @@
 
 本指南基于 2026 年 12 月最新实测流程整理，附 **6 张全流程实拍通关截图**，分三部分带你从零跑通：
 
-- **第一部分**：准备一个美区 Google 账号（老号改美区，或等 OKSub 即将上线的美区谷歌成品号）
+- **第一部分**：准备一个美区 Google 账号（老号改美区，或直接在 OKSub 购买 ¥12 美区谷歌成品号）
 - **第二部分**：下载登录 Antigravity，用 **Take a selfie with your phone（手机自拍）** 一次过反重力验证
 - **第三部分**：在 **OKSub** 支付宝充值 **Google AI Pro**（免密码自助兑换，重开反重力即享高配额度）
 
@@ -29,7 +29,7 @@
 - [先看正确顺序（避坑提醒）](#先看正确顺序避坑提醒)
 - [第一部分：准备美区 Google 账号（或把现有账号地区改到美国）](#第一部分准备美区-google-账号或把现有账号地区改到美国)
   - [方案 A：把现有 Google 账号归属地改到美国](#方案-a把现有-google-账号归属地改到美国)
-  - [方案 B：直接用美区 Google 成品号（OKSub 即将上线）](#方案-b直接用美区-google-成品号oksub-即将上线)
+  - [方案 B：直接购买美区 Google 成品号（OKSub 已上线 · ¥12 自动发货）](#方案-b直接购买美区-google-成品号oksub-已上线--12-自动发货)
 - [第二部分：下载登录反重力（Antigravity），完成账号验证（实拍 6 步）](#第二部分下载登录反重力antigravity完成账号验证实拍-6-步)
   - [第 1 步：下载并安装 Google Antigravity](#第-1-步下载并安装-google-antigravity)
   - [第 2 步：登录美区账号，遇到验证提示点 Verify](#第-2-步登录美区账号遇到验证提示点-verify)
@@ -71,13 +71,14 @@ Antigravity 与 Google AI Pro / Ultra 订阅都强依赖 Google 账号的 **国�
    - 打开 **[one.google.com/settings](https://one.google.com/settings)**，确认账号当前**没有生效中的 Google One / AI 付费订阅**（后期充值不支持覆盖已有订阅）；
    - 打开 **[Google AI 官方套餐页](https://one.google.com/about/google-ai-plans/)**，点击 **Get Pro** 测试，确认页面**不会提示「所在地区不可用」**。
 
-### 方案 B：直接用美区 Google 成品号（OKSub 即将上线）
+### 方案 B：直接购买美区 Google 成品号（OKSub 已上线 · ¥12 自动发货）
 
-如果你手上没有 Google 账号，或者老号因为历史付款资料锁区、改区被拒、已有未到期订阅冲突，直接准备一个干净的美区 Google 账号最省心。
+如果你手上没有 Google 账号，或者老号因为历史付款资料锁区、改区被拒、已有未到期订阅冲突，直接入手一个干净的美区 Google 账号成品号最省心：
 
 > [!TIP]
-> **🚀 上新预告**：**[OKSub](https://oksub.net/gemini)** 马上就会正式上线 **美区 Google 账号成品号**，拿到即可直接登录反重力，并一站式配套充值 Google AI Pro / Ultra！
-> 急用可以先加客服微信 **`gracereview716`**（或 Telegram **[@aispace_kefu](https://t.me/aispace_kefu)**）咨询预约，成品号上架后本仓库也会第一时间补充直达链接。
+> **🚀 直达下单**：**[美区 Google 账号成品号（¥12 / 个 · 付款自动发货）](https://oksub.net/checkout/google-us-account)**（实时库存见 **[OKSub Gemini 专区](https://oksub.net/gemini#pricing)**）
+> - **交付格式**：`邮箱----密码----辅助邮箱----2FA`（一次性买断，不含 Pro/Ultra 付费订阅）
+> - **2FA 获取方式**：挂稳定美国节点登录 `accounts.google.com`，验证选 2FA 验证码并打开 **[www.2fa.fun](https://www.2fa.fun)** 粘贴 2FA 密钥即可实时获取 6 位一次性动态码，到手 1 小时内完成首次登录验活。
 
 ---
 
@@ -230,7 +231,7 @@ Verify your account to continue.
 <details>
 <summary><b>3. 我没有美区 Google 账号，或者老号改美区失败怎么办？</b></summary>
 <br />
-可以先在 <a href="https://policies.google.com/country-association-form">Google 归属地更改页</a> 提交申请；如果不想折腾或老号改区被拒，OKSub 即将上线美区 Google 成品号，急用可先加微信客服 <code>gracereview716</code> 咨询预约。
+可以先在 <a href="https://policies.google.com/country-association-form">Google 归属地更改页</a> 提交申请；如果不想折腾或老号改区被拒，可以直接在 <a href="https://oksub.net/checkout/google-us-account">OKSub 购买美区 Google 账号成品号（¥12/个，自动发货）</a>，包含 <code>邮箱----密码----辅助邮箱----2FA</code>，登录 2FA 验证码直接去 <a href="https://www.2fa.fun">www.2fa.fun</a> 粘贴 2FA 密钥获取。
 </details>
 
 <details>

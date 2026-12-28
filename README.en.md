@@ -34,9 +34,11 @@ Always follow this order to avoid buying a subscription on an ineligible account
    - Open **[one.google.com/settings](https://one.google.com/settings)** and make sure you have **no active Google One / AI subscription** (cannot overwrite existing subscriptions).
    - Open **[Google AI Plans](https://one.google.com/about/google-ai-plans/)** and click **Get Pro** to confirm there is no regional restriction message.
 
-### Option B: Ready-to-Use US Google Accounts (Coming Soon on OKSub)
+### Option B: Ready-to-Use US Google Accounts (Available on OKSub · ¥12 Auto-Delivery)
 
-If your account cannot switch regions or has conflicting subscriptions, **OKSub** will soon launch ready-to-use **US Google accounts** tailored for Antigravity and Google AI Pro/Ultra. Contact WeChat `gracereview716` or Telegram [@aispace_kefu](https://t.me/aispace_kefu) for early inquiries.
+If your account cannot switch regions or has conflicting subscriptions, you can buy a clean **[US Google Account on OKSub (¥12 / one-time, instant auto-delivery)](https://oksub.net/checkout/google-us-account)**:
+- **Format**: `email----password----recovery_email----2FA_secret` (blank account, does not include Pro/Ultra subscription).
+- **How to use 2FA**: When signing in on a US node, choose Google Authenticator / 2FA verification and paste your 2FA secret at **[www.2fa.fun](https://www.2fa.fun)** to get a 6-digit one-time code. Verify first login within 1 hour of delivery.
 
 ---
 
