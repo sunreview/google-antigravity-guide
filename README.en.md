@@ -128,9 +128,10 @@ Once your account passes Antigravity verification and has no active Google One /
 
 ---
 
-## 🔗 Links
+## 🔗 Related OKSub Open-Source Guides
 
-- US Google Account (¥12 auto-delivery with 2FA): [https://oksub.net/checkout/google-us-account](https://oksub.net/checkout/google-us-account)
-- Web Guide (Chinese): [https://oksub.net/blog/antigravity-guide](https://oksub.net/blog/antigravity-guide)
-- OKSub Gemini Store: [https://oksub.net/gemini](https://oksub.net/gemini)
-- Support: WeChat `gracereview716` / Telegram [@aispace_kefu](https://t.me/aispace_kefu)
+- **Gemini & Antigravity**: `google-antigravity-guide` (current repo) · [OKSub Gemini Store](https://oksub.net/gemini) · [US Google Account ¥12](https://oksub.net/checkout/google-us-account)
+- **ChatGPT**: [ChatGPT-Plus-Recharge-Guide](https://github.com/sunreview/ChatGPT-Plus-Recharge-Guide) · [oksub-chatgpt-plus-recharge-guide](https://github.com/sunreview/oksub-chatgpt-plus-recharge-guide) · [chatgpt-register-guide](https://github.com/sunreview/chatgpt-register-guide) · [gpt-6-astra-guide](https://github.com/sunreview/gpt-6-astra-guide) · [chatgpt-image-guide](https://github.com/sunreview/chatgpt-image-guide) · [oksub-chatgpt-guides](https://github.com/sunreview/oksub-chatgpt-guides)
+- **Claude & Claude Code**: [Claude-Pro-Subscription-Guide](https://github.com/sunreview/Claude-Pro-Subscription-Guide) · [anti-ban-claude-code-vps-guide](https://github.com/sunreview/anti-ban-claude-code-vps-guide) · [anti-claude](https://github.com/sunreview/anti-claude) · [claude-pro-cliproxyapi-mac](https://github.com/sunreview/claude-pro-cliproxyapi-mac) · [claude-anti-ban-reality-hy2-vpn](https://github.com/sunreview/claude-anti-ban-reality-hy2-vpn) · [GetClaudeProByAppleIO](https://github.com/sunreview/GetClaudeProByAppleIO)
+- **Web Guide (Chinese)**: [https://oksub.net/blog/antigravity-guide](https://oksub.net/blog/antigravity-guide)
+- **Support**: WeChat `gracereview716` / Telegram [@aispace_kefu](https://t.me/aispace_kefu)

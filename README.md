@@ -16,7 +16,7 @@
 [![Google AI Pro](https://img.shields.io/badge/OKSub-Gemini%20Pro%20%C2%A5149%2F%E6%9C%88-10B981?style=flat-square)](https://oksub.net/gemini)
 [![Online Guide](https://img.shields.io/badge/Web%20Edition-oksub.net%2Fblog%2Fantigravity--guide-6366F1?style=flat-square)](https://oksub.net/blog/antigravity-guide)
 
-> **国内 Gemini 使用入门 · 美区谷歌账号准备（改区 / 成品号） · 手机自拍一次过 Antigravity 验证 · Gemini 充值（Google AI Pro / Ultra 支付宝免密码自助开通）** ✨
+> **国内 Gemini 使用入门 · 美区谷歌账号准备（改区 / 成品号） · 手机自拍一次过 Antigravity 验证 · Gemini 充值（Google AI Pro / Ultra 支付宝/微信免密码自助开通）** ✨
 
 想在国内顺畅完成 **Gemini 使用**、**Gemini 充值（Google AI Pro / Ultra）**，并用上 Google 最新 AI Agent 开发平台 **Google Antigravity**（国内开发者常称「**反重力**」，支持多 Agent 并行写代码、调终端、操作浏览器自动测试，底层集成 **Gemini 4 Neon / 4 Carbon**），本指南基于 2026 年 12 月最新实测流程整理，附 **6 张全流程实拍通关截图**，分三部分带你从零跑通：
 
@@ -245,13 +245,28 @@ Verify your account to continue.
 先打开 <a href="https://one.google.com">one.google.com</a> 确认 Google AI Pro 与 5TB 云存储已经到账；确认到账后，在 Antigravity 客户端里退出登录并重新登录同一个美区 Google 账号，套餐额度就会同步刷新为 Pro。
 </details>
 
+<!-- OKSUB-ECOSYSTEM:START -->
 ---
 
-## 🔗 相关教程与资源
+## 📚 OKSub AI 订阅与实战开源教程矩阵（全系列互链）
 
-- 🇺🇸 **美区 Google 账号成品号（¥12/个 · 自动发货含 2FA）**：[https://oksub.net/checkout/google-us-account](https://oksub.net/checkout/google-us-account)
-- 🌐 **OKSub Gemini / Google AI 充值专区**：[https://oksub.net/gemini](https://oksub.net/gemini)
-- 📖 **本文官网阅读版**：[https://oksub.net/blog/antigravity-guide](https://oksub.net/blog/antigravity-guide)
-- 📖 **Gemini Pro / Ultra 免密码开通与排查指南**：[https://oksub.net/blog/gemini-recharge-guide](https://oksub.net/blog/gemini-recharge-guide)
-- 🚀 **姊妹仓库 · Claude Code 美国独立 VPS 防封部署实战**：[sunreview/anti-ban-claude-code-vps-guide](https://github.com/sunreview/anti-ban-claude-code-vps-guide)
-- 💬 **客服支持**：微信 `gracereview716` / Telegram [@aispace_kefu](https://t.me/aispace_kefu)
+覆盖 **Gemini / Antigravity（反重力）**、**ChatGPT（Plus / Pro / Codex）** 与 **Claude / Claude Code（免 KYC & 防封）** 全套实战教程，支持 **支付宝 / 微信支付（0% 手续费，可开企业电子普通发票）**：
+
+| 生态 | 专题教程 | 开源仓库 | 核心亮点 |
+| :--- | :--- | :--- | :--- |
+| Gemini | 🪐 **Gemini 充值 & Antigravity（反重力）指南** | `google-antigravity-guide` 📍 当前仓库 | 美区谷歌账号（¥12 自动发货）+ 手机自拍一次过反重力验证 + Google AI Pro / Ultra 免密码开通 |
+| ChatGPT | 💬 **ChatGPT Plus / Pro 充值总指南** | [ChatGPT-Plus-Recharge-Guide](https://github.com/sunreview/ChatGPT-Plus-Recharge-Guide) | ChatGPT Plus（¥139）/ Pro 100（卡付 ¥689 · iOS 可覆盖 ¥710）/ Pro 200 国内免密码开通 |
+| ChatGPT | 📖 **ChatGPT Plus 实拍图文教程** | [oksub-chatgpt-plus-recharge-guide](https://github.com/sunreview/oksub-chatgpt-plus-recharge-guide) | 支付宝 / 微信 0% 手续费，session 免密码自助充值全步骤 + 安全性解答 |
+| ChatGPT | 🆕 **ChatGPT 官网免费注册教程** | [chatgpt-register-guide](https://github.com/sunreview/chatgpt-register-guide) | 免海外手机号，QQ / Gmail 邮箱 2 分钟注册 + 年龄验证与两步验证设置 |
+| ChatGPT | 🧠 **GPT-6 Astra 使用与选型指南** | [gpt-6-astra-guide](https://github.com/sunreview/gpt-6-astra-guide) | GPT-6.2 Astra 与 Sol 区别、推理强度设置与 Plus / Pro 额度对比 |
+| ChatGPT | 🎨 **ChatGPT 生图教程与提示词大全** | [chatgpt-image-guide](https://github.com/sunreview/chatgpt-image-guide) | GPT Image 实测效果、透明背景贴纸与高颜值提示词模板 |
+| ChatGPT | 📚 **ChatGPT 中文教程合集索引** | [oksub-chatgpt-guides](https://github.com/sunreview/oksub-chatgpt-guides) | 一站直达 ChatGPT 注册、Plus/Pro 充值、GPT-6 Astra 与生图全套教程 |
+| Claude | 🤖 **Claude Pro / Max / Claude Code 成品号** | [Claude-Pro-Subscription-Guide](https://github.com/sunreview/Claude-Pro-Subscription-Guide) | 美区免 KYC 实名独享成品号（实体卡渠道），支持微信/支付宝与 Claude Code |
+| Claude | 🚀 **Claude Code 美国独立 VPS 防封实战** | [anti-ban-claude-code-vps-guide](https://github.com/sunreview/anti-ban-claude-code-vps-guide) | 固定原生 IP + Mac Remote-SSH 零延迟开发 + 文件实时同步终极方案 |
+| Claude | 🛡️ **Claude 防封号经验与避坑总纲** | [anti-claude](https://github.com/sunreview/anti-claude) | Claude 风控触发机制、纯净网络习惯与账号保活经验总结 |
+| Claude | 🔌 **固定出口 + Mac CLIProxyAPI 接入** | [claude-pro-cliproxyapi-mac](https://github.com/sunreview/claude-pro-cliproxyapi-mac) | 服务器固定出口授权 Claude Pro，Mac 本地终端无缝调用 Claude Code |
+| Claude | 🌐 **自建纯净代理防封全流程** | [claude-anti-ban-reality-hy2-vpn](https://github.com/sunreview/claude-anti-ban-reality-hy2-vpn) | VLESS-Reality + Hysteria2 一键部署 + Clash Verge + DNS 防泄露指南 |
+| Claude | 📱 **iPhone 美区 App Store 订阅指南** | [GetClaudeProByAppleIO](https://github.com/sunreview/GetClaudeProByAppleIO) | 适合 iOS 用户的美区 Apple ID + 礼品卡内购订阅 ChatGPT / Claude 实操 |
+
+👉 **一站直达入口**：[ChatGPT 代充（¥139起）](https://oksub.net/) · [Gemini Pro / Ultra & 美区谷歌号（¥12起）](https://oksub.net/gemini) · [Claude Pro / Max 免 KYC 成品号](https://oksub.net/claude) · 客服微信 `gracereview716` / Telegram [@aispace_kefu](https://t.me/aispace_kefu)
+<!-- OKSUB-ECOSYSTEM:END -->
