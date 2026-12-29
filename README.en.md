@@ -1,4 +1,10 @@
-# 🪐 Google Antigravity Setup, Verification & Google AI Pro Guide (2026)
+<p align="center">
+  <a href="https://oksub.net/gemini">
+    <img src="./images/hero-logo.webp" alt="Google Antigravity & Gemini Setup, Verification and Google AI Pro Guide" width="100%" />
+  </a>
+</p>
+
+# 🪐 Google Antigravity Setup, Selfie Verification & Gemini Pro / Ultra Recharge Guide (2026)
 
 <p align="center">
   <a href="./README.md">简体中文</a> &nbsp;|&nbsp; <b>English</b>
@@ -6,6 +12,7 @@
 
 [![Antigravity](https://img.shields.io/badge/Google-Antigravity%20IDE-4285F4?style=flat-square&logo=google&logoColor=white)](https://antigravity.google/download)
 [![Platform](https://img.shields.io/badge/Platform-macOS%20%7C%20Windows%20%7C%20Linux-111827?style=flat-square)](https://antigravity.google/download)
+[![US Google Account](https://img.shields.io/badge/OKSub-US%20Google%20Account%20%C2%A512-2563EB?style=flat-square)](https://oksub.net/checkout/google-us-account)
 [![Google AI Pro](https://img.shields.io/badge/OKSub-Google%20AI%20Pro-10B981?style=flat-square)](https://oksub.net/gemini)
 
 > **Prepare a US Google Account · Pass Antigravity Account Verification via Phone Selfie · Upgrade to Google AI Pro on OKSub (Passwordless Chrome Flow)**

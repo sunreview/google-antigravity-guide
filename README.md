@@ -1,4 +1,10 @@
-# 🪐 Google Antigravity（反重力）国内使用与开通教程（2026 最新）
+<p align="center">
+  <a href="https://oksub.net/gemini">
+    <img src="./images/hero-logo.webp" alt="Google Antigravity & Gemini 国内使用与充值开通指南" width="100%" />
+  </a>
+</p>
+
+# 🪐 2026 Gemini 充值 & Gemini 使用完全指南：Google Antigravity（反重力）上手、自拍过验证与 Google AI Pro 开通教程
 
 <p align="center">
   <b>简体中文</b> &nbsp;|&nbsp; <a href="./README.en.md">English</a>
@@ -7,14 +13,12 @@
 [![Antigravity](https://img.shields.io/badge/Google-Antigravity%20IDE-4285F4?style=flat-square&logo=google&logoColor=white)](https://antigravity.google/download)
 [![Platform](https://img.shields.io/badge/Platform-macOS%20%7C%20Windows%20%7C%20Linux-111827?style=flat-square)](https://antigravity.google/download)
 [![US Google Account](https://img.shields.io/badge/OKSub-%E7%BE%8E%E5%8C%BA%E8%B0%B7%E6%AD%8C%E6%88%90%E5%93%81%E5%8F%B7%20%C2%A512-2563EB?style=flat-square)](https://oksub.net/checkout/google-us-account)
-[![Google AI Pro](https://img.shields.io/badge/OKSub-Google%20AI%20Pro%20%C2%A5149%2F%E6%9C%88-10B981?style=flat-square)](https://oksub.net/gemini)
+[![Google AI Pro](https://img.shields.io/badge/OKSub-Gemini%20Pro%20%C2%A5149%2F%E6%9C%88-10B981?style=flat-square)](https://oksub.net/gemini)
 [![Online Guide](https://img.shields.io/badge/Web%20Edition-oksub.net%2Fblog%2Fantigravity--guide-6366F1?style=flat-square)](https://oksub.net/blog/antigravity-guide)
 
-> **美区谷歌号准备（支持改区 / 成品号） · 手机自拍一次过反重力账号验证 · OKSub 支付宝免密码升级 Google AI Pro** ✨
+> **国内 Gemini 使用入门 · 美区谷歌账号准备（改区 / 成品号） · 手机自拍一次过 Antigravity 验证 · Gemini 充值（Google AI Pro / Ultra 支付宝免密码自助开通）** ✨
 
-**Google Antigravity**（国内开发者常称「**反重力**」）是 Google 推出的新一代 AI Agent 开发平台，支持多 Agent 并行写代码、调终端、操作浏览器自动测试，底层深度集成 **Gemini 4 Neon / 4 Carbon** 等旗舰模型。
-
-本指南基于 2026 年 12 月最新实测流程整理，附 **6 张全流程实拍通关截图**，分三部分带你从零跑通：
+想在国内顺畅完成 **Gemini 使用**、**Gemini 充值（Google AI Pro / Ultra）**，并用上 Google 最新 AI Agent 开发平台 **Google Antigravity**（国内开发者常称「**反重力**」，支持多 Agent 并行写代码、调终端、操作浏览器自动测试，底层集成 **Gemini 4 Neon / 4 Carbon**），本指南基于 2026 年 12 月最新实测流程整理，附 **6 张全流程实拍通关截图**，分三部分带你从零跑通：
 
 - **第一部分**：准备一个美区 Google 账号（老号改美区，或直接购买 **[OKSub 美区谷歌成品号 · ¥12 自动发货](https://oksub.net/checkout/google-us-account)**）
 - **第二部分**：下载登录 Antigravity，用 **Take a selfie with your phone（手机自拍）** 一次过反重力验证
